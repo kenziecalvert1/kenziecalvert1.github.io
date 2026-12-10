@@ -2,7 +2,7 @@
 /*-----------------------------------------------------------------------------------*/
 
 body {
-  background: #ffffff;
+  background: #dfcedf;
   color: #898989;
   font-family: BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", sans-serif;;
   font-weight: 300;
@@ -292,7 +292,7 @@ nav ul li a {
 #about {
   width: 100%;
   height: auto;
-  background: #f7f7f7;
+  background: #dfcedf;
   padding-top: 190px;
 }
 
@@ -327,7 +327,7 @@ nav ul li a {
 /*-----------------------------------------------------------------------------------*/
 
 #services {
-  background: #f7f7f7;
+  background: #dfcedf;
   position: relative;
   padding-bottom: 80px;
 }
@@ -457,7 +457,7 @@ nav ul li a {
 #journal,  #journal-blog {
   height: auto;
   width: 100%;
-  background: #f7f7f7;
+  background: #dfcedf;
   padding-bottom: 60px;
   position: relative;
 }
@@ -576,7 +576,7 @@ nav ul li a {
 /*-----------------------------------------------------------------------------------*/
 
 #footer {
-  background: #f7f7f7;
+  background: #dfcedf;
   padding-top: 50px;
   padding-bottom: 50px;
 }
