@@ -371,3 +371,16 @@
     margin-right: 0;
   }
 }
+
+/* Compact header on phones */
+@media (max-width: 767px) {
+  nav {
+    padding: 8px 15px;
+  }
+  .logo img {
+    height: 48px;
+  }
+  .responsive {
+    padding-top: 10px;
+  }
+}
