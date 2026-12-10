@@ -219,7 +219,9 @@ nav ul li a {
 
 .logo img {
   height: 64px;
-  width: auto;
+  width: 64px;
+  border-radius: 50%;
+  object-fit: cover;
 }
 
 .responsive {
