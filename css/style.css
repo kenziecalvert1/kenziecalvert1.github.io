@@ -2,7 +2,7 @@
 /*-----------------------------------------------------------------------------------*/
 
 body {
-  background: #ffffff;
+  background: #fffeff;
   color: #898989;
   font-family: BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", sans-serif;;
   font-weight: 300;
@@ -237,7 +237,7 @@ nav ul li a {
 #header {
   /*background: url("../images/home-bg.jpg") repeat scroll center center / cover;*/
   /* background-color: #001b27;*/
-  background-color: #1d3657;
+  background-color: #dfcedf;
   height: 90vh;
   width: 100%;
 }
@@ -257,7 +257,7 @@ nav ul li a {
   font-weight: 700;
   margin-bottom: 10px;
   text-transform: uppercase;
-  color: #fff;
+  color: #1d3657;
 }
 
 .header-content p {
@@ -266,7 +266,7 @@ nav ul li a {
   margin-top: 0;
   margin-bottom: 30px;
   text-transform: capitalize;
-  color: #fff;
+  color: #1d3657;
   font-weight: 500;
 }
 
@@ -276,13 +276,13 @@ nav ul li a {
 }
 
 .header-content .list-social li i {
-  color: #fff;
+  color: #1d3657;
   font-size: 30px;
 }
 
 .header-content .list-social li a {
   font-size: 20px;
-  color: #fff;
+  color: #1d3657;
 } 
 
 /*-----------------------------------------------------------------------------------*/
@@ -292,7 +292,7 @@ nav ul li a {
 #about {
   width: 100%;
   height: auto;
-  background: #f7f7f7;
+  background: #fffeff;
   padding-top: 190px;
 }
 
@@ -327,7 +327,7 @@ nav ul li a {
 /*-----------------------------------------------------------------------------------*/
 
 #services {
-  background: #f7f7f7;
+  background: #fffeff;
   position: relative;
   padding-bottom: 80px;
 }
@@ -457,7 +457,7 @@ nav ul li a {
 #journal,  #journal-blog {
   height: auto;
   width: 100%;
-  background: #f7f7f7;
+  background: #fffeff;
   padding-bottom: 60px;
   position: relative;
 }
@@ -576,7 +576,7 @@ nav ul li a {
 /*-----------------------------------------------------------------------------------*/
 
 #footer {
-  background: #f7f7f7;
+  background: #fffeff;
   padding-top: 50px;
   padding-bottom: 50px;
 }
