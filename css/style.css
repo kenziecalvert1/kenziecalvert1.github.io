@@ -654,3 +654,22 @@ nav ul li a {
     height: 600px;
   }
 }
+
+/* Case study page */
+.case-study .container {
+  max-width: 1200px;
+}
+
+.case-study-img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.case-study-contact {
+  margin-top: 40px;
+}
+
+.case-study-contact .btn {
+  margin: 0 8px 10px;
+}
