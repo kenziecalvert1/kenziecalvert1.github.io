@@ -227,6 +227,41 @@ nav ul li a {
 .responsive {
   display: none;
   font-size: 23px;
+  background: none;
+  border: 0;
+  padding: 10px 4px;
+  cursor: pointer;
+}
+
+.responsive:focus {
+  outline: none;
+}
+
+.responsive:focus-visible {
+  outline: 2px solid #1d3657;
+  outline-offset: 2px;
+}
+
+.responsive span {
+  display: block;
+  width: 26px;
+  height: 3px;
+  margin: 5px 0;
+  border-radius: 2px;
+  background: #1d3657;
+  transition: transform .2s ease, opacity .2s ease;
+}
+
+.responsive[aria-expanded="true"] span:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+}
+
+.responsive[aria-expanded="true"] span:nth-child(2) {
+  opacity: 0;
+}
+
+.responsive[aria-expanded="true"] span:nth-child(3) {
+  transform: translateY(-8px) rotate(-45deg);
 }
 
 .active {
