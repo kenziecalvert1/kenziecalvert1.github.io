@@ -18,6 +18,7 @@ $(document).ready(function() {
       $(this).removeClass('active');
       if ($(window).width() < 768) {
         $('.nav-menu').slideUp();
+        $('.responsive').attr('aria-expanded', 'false');
       }
     });
 
