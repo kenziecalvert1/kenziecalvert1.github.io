@@ -68,6 +68,8 @@ $(document).ready(function() {
   // ========================================================================= //
 
   $('.responsive').on('click', function(e) {
+    var open = $(this).attr('aria-expanded') === 'true';
+    $(this).attr('aria-expanded', open ? 'false' : 'true');
     $('.nav-menu').slideToggle();
   });
 
