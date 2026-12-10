@@ -631,3 +631,23 @@ nav ul li a {
 .credits {
   font-size: 13px;
 }
+
+/* Embedded resume */
+.resume-embed {
+  max-width: 900px;
+  margin: 0 auto 30px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, .08);
+}
+
+.resume-embed iframe {
+  display: block;
+  width: 100%;
+  height: 1100px;
+  border: 0;
+}
+
+@media (max-width: 767px) {
+  .resume-embed iframe {
+    height: 600px;
+  }
+}
