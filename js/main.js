@@ -79,7 +79,7 @@ $(document).ready(function() {
 
   $(function() {
     typed.typed({
-      strings: ["McKenzie Calvert", "UX Designer", "FrontEnd Developer", "Curious", "UI Designer"],
+      strings: ["McKenzie Calvert", "UX Designer", "UX Researcher", "Curious", "Creative", "User Advocate", "Workflow Optimizer", "Customer Advocate"],
       typeSpeed: 100,
       loop: true,
     });
