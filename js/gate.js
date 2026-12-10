@@ -9,7 +9,7 @@
  *   printf 'your-new-password' | shasum -a 256
  */
 (function () {
-  var PASSWORD_HASH = '057ba03d6c44104863dc7361fe4578965d1887360f90a0895882e58a6248fc86';
+  var PASSWORD_HASH = 'a7389df9baa0a4bd11f60c88654f9c553ab05e80a011f839854bfd1ce660dbd7';
   var STORAGE_KEY = 'portfolio-unlocked';
 
   function isUnlocked() {
