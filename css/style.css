@@ -842,3 +842,5 @@ nav ul li a {
   .research-project { margin-bottom: 60px; }
   .research-project-img { margin-bottom: 26px; }
 }
+.research-more { display: inline-block; margin-top: 8px; font-weight: 600; color: #1d3657; border-bottom: 2px solid #1d3657; padding-bottom: 2px; }
+.research-more:hover { color: #8a6a8a; border-color: #8a6a8a; text-decoration: none; }
