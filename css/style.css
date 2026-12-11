@@ -863,3 +863,7 @@ nav ul li a {
 /* Wedding case study */
 .wedding-hero { margin-bottom: 40px; }
 .wedding-section-label { margin-bottom: 30px; }
+.wedding-stats { margin: -30px 0 60px; }
+.wedding-stat { text-align: center; color: #555; font-size: 15px; line-height: 1.4; margin-bottom: 24px; }
+.wedding-stat strong { display: block; font-size: 48px; font-weight: 700; color: #1d3657; line-height: 1.1; margin-bottom: 6px; }
+@media (max-width: 767px) { .wedding-stats { margin: -15px 0 40px; } .wedding-stat strong { font-size: 36px; } }
