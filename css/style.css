@@ -867,3 +867,8 @@ nav ul li a {
 .wedding-stat { text-align: center; color: #555; font-size: 15px; line-height: 1.4; margin-bottom: 24px; }
 .wedding-stat strong { display: block; font-size: 48px; font-weight: 700; color: #1d3657; line-height: 1.1; margin-bottom: 6px; }
 @media (max-width: 767px) { .wedding-stats { margin: -15px 0 40px; } .wedding-stat strong { font-size: 36px; } }
+.wedding-timeline { list-style: none; padding: 0; margin: 0 0 20px; border-left: 2px solid #1d3657; }
+.wedding-timeline li { padding: 4px 0 4px 16px; color: #555; }
+.wedding-timeline strong { display: inline-block; min-width: 70px; color: #1d3657; }
+.wedding-menus .research-project-img { box-shadow: 0 2px 10px rgba(0,0,0,0.12); }
+@media (max-width: 767px) { .wedding-menus { margin-bottom: 20px; } }
