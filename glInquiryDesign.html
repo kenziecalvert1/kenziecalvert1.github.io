@@ -94,6 +94,7 @@
         <p class="research-meta">Background</p>
         <h2>From separate lookup screens to one place to search</h2>
         <p>Accountants use general ledger inquiry every day to answer questions like &ldquo;what&rsquo;s the balance of this account?&rdquo; or &ldquo;what posted to this control number?&rdquo; Building on the <a href="accountingResearchFY23.html">GL inquiry SUS and usability research</a>, these designs bring every inquiry into one home page, with smart defaults, a consistent pop-up for each inquiry type and results that are easy to filter, download and print.</p>
+        <p><strong>A note on timing:</strong> my work on these designs was cut short in 2024, when I moved to a new team in a reorg. The designs below are where I left them, before they were finished. At the end, you can see <a href="#shipped">what the finished product looks like in 2026</a>.</p>
       </section>
 
       <section class="comp-block">
@@ -198,6 +199,44 @@
             <figure class="comp-design">
               <img src="images/gl-design/reference-results.jpg" alt="Reference detail results with a separate card for each reference showing store, journal, type and accounting date" loading="lazy">
               <figcaption><strong>One card per reference.</strong> Each reference gets its own card with the store, journal, type and accounting date in the header, plus its own download and print.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="comp-block" id="shipped">
+        <p class="research-meta">Where it landed &middot; 2026</p>
+        <h2>The finished product, two years later</h2>
+        <p>The project kept going after I moved teams in 2024. Here is what GL inquiry looks like in 2026. Many of the ideas from my designs are still there: the four standard inquiries, an amount search, results subtotaled by store or company with an inquiry total, and column options, download and print on every result. The biggest change is the search itself. Instead of a home page and pop-ups, each inquiry has its own tab, and the search fields live in a side panel that collapses once results load.</p>
+        <div class="row">
+          <div class="col-md-8">
+            <figure class="comp-design">
+              <img src="images/gl-design/shipped-balance-search.jpg" alt="Shipped GL inquiry with tabs for each inquiry type, an empty account balance area and a search panel on the right" loading="lazy">
+              <figcaption><strong>Tabs and a search panel.</strong> Each standard inquiry, plus amount search and posting description, has its own tab. The empty state points users to the search panel on the right.</figcaption>
+            </figure>
+          </div>
+          <div class="col-md-4">
+            <figure class="comp-design">
+              <img src="images/gl-design/shipped-search-panel.jpg" alt="Search panel with saved searches, accounting group, GL company list, account list, daily balance date and year type" loading="lazy">
+              <figcaption><strong>Saved searches.</strong> Selected companies and accounts are listed with a delete action, and a search can be saved and reused.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <figure class="comp-design">
+          <img src="images/gl-design/shipped-balance-results.jpg" alt="Shipped account balance results with balance forward, day, current month, month end, future month and total balance columns and a company subtotal" loading="lazy">
+          <figcaption><strong>Account balance results.</strong> The search panel collapses to give the table room, and balances still roll up to a subtotal for each company.</figcaption>
+        </figure>
+        <div class="row">
+          <div class="col-md-6">
+            <figure class="comp-design">
+              <img src="images/gl-design/shipped-control-results.jpg" alt="Shipped control detail results with all rows, details and summary options, account and control subtotals and an inquiry total" loading="lazy">
+              <figcaption><strong>Control detail.</strong> Subtotals by account and control, an inquiry total, and a new switch between all rows, details and summary.</figcaption>
+            </figure>
+          </div>
+          <div class="col-md-6">
+            <figure class="comp-design">
+              <img src="images/gl-design/shipped-amount-search.jpg" alt="Shipped amount search results listing postings that match an amount" loading="lazy">
+              <figcaption><strong>Amount search.</strong> Searching by amount, which started as an option in my area dropdown, became its own tab.</figcaption>
             </figure>
           </div>
         </div>
