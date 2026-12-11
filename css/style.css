@@ -844,3 +844,18 @@ nav ul li a {
 }
 .research-more { display: inline-block; margin-top: 8px; font-weight: 600; color: #1d3657; border-bottom: 2px solid #1d3657; padding-bottom: 2px; }
 .research-more:hover { color: #8a6a8a; border-color: #8a6a8a; text-decoration: none; }
+
+/* 404 competition page */
+.comp-facts { display: flex; flex-wrap: wrap; gap: 28px; margin-top: 24px; }
+.comp-facts li { color: #1d3657; font-weight: 600; font-size: 16px; }
+.comp-facts span { display: block; font-size: 12px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: #8a6a8a; margin-bottom: 4px; }
+.comp-block { margin-bottom: 80px; }
+.comp-block h2 { font-size: 28px; font-weight: 700; color: #1d3657; margin-bottom: 16px; }
+.comp-block p, .comp-learned li { font-size: 16px; line-height: 1.7; color: #444; }
+.comp-design { margin: 0 0 36px; }
+.comp-design img { display: block; width: 100%; border-radius: 10px; border: 1px solid #ece4ec; box-shadow: 0 10px 30px rgba(29, 54, 87, 0.10); margin-bottom: 14px; }
+.comp-design figcaption { font-size: 15px; line-height: 1.6; color: #555; }
+.comp-design figcaption strong { color: #1d3657; }
+.comp-learned { padding-left: 20px; }
+.comp-learned li { margin-bottom: 12px; }
+@media (max-width: 767px) { .comp-block { margin-bottom: 56px; } .comp-page .research-project-img { margin-bottom: 26px; } }
