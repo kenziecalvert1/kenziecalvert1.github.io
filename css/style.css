@@ -708,3 +708,21 @@ nav ul li a {
 .case-study-contact .btn {
   margin: 0 8px 10px;
 }
+
+/* Bio collage under the About section */
+.bio-collage {
+  margin-top: 100px;
+}
+
+.bio-collage img {
+  display: block;
+  width: 100%;
+  height: auto;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, .08);
+}
+
+@media (max-width: 767px) {
+  .bio-collage {
+    margin-top: 40px;
+  }
+}
