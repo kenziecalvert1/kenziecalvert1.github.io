@@ -872,3 +872,5 @@ nav ul li a {
 .wedding-timeline strong { display: inline-block; min-width: 70px; color: #1d3657; }
 .wedding-menus .research-project-img { box-shadow: 0 2px 10px rgba(0,0,0,0.12); }
 @media (max-width: 767px) { .wedding-menus { margin-bottom: 20px; } }
+.wedding-logo { width: 100%; max-width: 200px; height: auto; }
+@media (max-width: 767px) { .wedding-logo { max-width: 140px; margin-bottom: 24px; } }
