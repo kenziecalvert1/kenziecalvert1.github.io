@@ -859,3 +859,7 @@ nav ul li a {
 .comp-learned { padding-left: 20px; }
 .comp-learned li { margin-bottom: 12px; }
 @media (max-width: 767px) { .comp-block { margin-bottom: 56px; } .comp-page .research-project-img { margin-bottom: 26px; } }
+
+/* Wedding case study */
+.wedding-hero { margin-bottom: 40px; }
+.wedding-section-label { margin-bottom: 30px; }
