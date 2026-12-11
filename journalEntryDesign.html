@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <script src="js/gate.js"></script>
+  <!-- meta -->
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>Journal Entry Design Highlights - McKenzie Calvert</title>
+  <meta content="" name="keywords">
+  <meta content="" name="description">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Poppins:300,300i,400,400i,500,500i,600,600i,700,700i|Playfair+Display:400,400i,700,700i,900,900i" rel="stylesheet">
+
+  <!-- Bootstrap CSS File -->
+  <link href="lib/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Libraries CSS Files -->
+  <link href="lib/ionicons/css/ionicons.min.css" rel="stylesheet">
+  <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+  <link href="lib/magnific-popup/magnific-popup.css" rel="stylesheet">
+  <link href="lib/hover/hover.min.css" rel="stylesheet">
+
+  <!-- Blog Stylesheet File -->
+  <link href="css/blog.css" rel="stylesheet">
+
+  <!-- Main Stylesheet File -->
+  <link href="css/style.css" rel="stylesheet">
+
+  <!-- Responsive css -->
+  <link href="css/responsive.css" rel="stylesheet">
+
+
+
+<script>
+    (function(h,o,t,j,a,r){
+        h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};
+        h._hjSettings={hjid:1851858,hjsv:6};
+        a=o.getElementsByTagName('head')[0];
+        r=o.createElement('script');r.async=1;
+        r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;
+        a.appendChild(r);
+    })(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');
+</script>
+</head>
+
+<body>
+
+  <!-- start section navbar -->
+  <nav id="main-nav-subpage" class="subpage-nav">
+    <div class="row">
+      <div class="container">
+
+        <div class="logo">
+          <a href="index.html"><img src="images/logo.png" alt="McKenzie Calvert logo"></a>
+        </div>
+
+        <button type="button" class="responsive" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+
+        <ul class="nav-menu list-unstyled">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#resume">Resume</a></li>
+          <li><a href="index.html#portfolio">Portfolio</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- End section navbar -->
+  <!-- start section main content -->
+  <main class="research-page comp-page">
+    <div class="container">
+
+      <section class="research-intro">
+        <img class="research-project-img wedding-hero" src="images/je-design/account-search.jpg" alt="Journal entry screen with a type-ahead account search open in the line posting table">
+        <div class="row">
+          <div class="col-lg-8">
+            <p class="research-kicker">2023 &ndash; 2024 &middot; Dealership accounting &middot; Design highlights</p>
+            <h1 class="research-title">Journal Entry Design Highlights</h1>
+            <p class="research-lead">A look at the end-to-end journal entry experience I designed for dealership accountants: creating and posting entries, catching errors early, batch posting with power posting, adjusting and reversing posted entries, and managing recurring entries.</p>
+            <ul class="comp-facts list-unstyled">
+              <li><span>Role</span>UX designer</li>
+              <li><span>Users</span>Dealership accountants</li>
+              <li><span>Tools</span>Figma</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="comp-block">
+        <p class="research-meta">Background</p>
+        <h2>From a keyboard-heavy legacy screen to a guided workflow</h2>
+        <p>Journal entry is one of the most-used tasks in dealership accounting, but the legacy screen relied on function keys, hidden posting feedback and fields that were hard to understand. Building on the <a href="journalEntryResearchFY22.html">FY22 journal entry research</a> and the <a href="journalEntryModernization.html">journal entry modernization</a> work, these designs bring every part of the workflow into one place, with clear required fields, inline validation and a running balance that is always visible.</p>
+      </section>
+
+      <section class="comp-block">
+        <p class="research-meta">Flow 1 &middot; Creating an entry</p>
+        <h2>One screen for the header and the line posting</h2>
+        <figure class="comp-design">
+          <img src="images/je-design/create-default.jpg" alt="Default create entry screen with header fields, an attach file link, the document line posting table and a balance bar" loading="lazy">
+          <figcaption><strong>Default view.</strong> What the user sees when they open journal entry. Required header fields are marked, the store defaults to the user&rsquo;s store, the accounting date defaults to today, and the debit, credit and total balance stay pinned to the bottom of the page.</figcaption>
+        </figure>
+        <div class="row">
+          <div class="col-md-6">
+            <figure class="comp-design">
+              <img src="images/je-design/account-search.jpg" alt="Account field with a type-ahead dropdown listing cash accounts" loading="lazy">
+              <figcaption><strong>Type-ahead account search.</strong> Typing part of an account name or number returns matching accounts, so users no longer need to memorize account numbers.</figcaption>
+            </figure>
+          </div>
+          <div class="col-md-6">
+            <figure class="comp-design">
+              <img src="images/je-design/line-filled.jpg" alt="A line filled out with account, amount, control and control 2, with the balance total shown in red" loading="lazy">
+              <figcaption><strong>Filling out the table.</strong> Users work through one editable cell at a time. When an entry is out of balance, the total turns red so it&rsquo;s easy to spot before posting.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-md-6">
+            <figure class="comp-design">
+              <img src="images/je-design/invalid-account.jpg" alt="Account field outlined in red with an Invalid Account error message" loading="lazy">
+              <figcaption><strong>Inline validation.</strong> Errors like an invalid account show right on the field, instead of after the user tries to post.</figcaption>
+            </figure>
+          </div>
+          <div class="col-md-6">
+            <figure class="comp-design">
+              <img src="images/je-design/more-menu.jpg" alt="More menu open with print, download entry data, download batch post template and upload batch post file options" loading="lazy">
+              <figcaption><strong>More options.</strong> The overflow menu holds print, download to Excel or PDF, and the batch post template and upload, so the main screen stays focused on the entry.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="comp-block">
+        <p class="research-meta">Flow 2 &middot; Unposted entries &amp; power posting</p>
+        <h2>Review, fix and post many entries at once</h2>
+        <figure class="comp-design">
+          <img src="images/je-design/unposted-entries.jpg" alt="Unposted entries table with filters, error indicators on two rows, and review and batch post buttons" loading="lazy">
+          <figcaption><strong>Unposted entries.</strong> Saved and uploaded entries wait here until they&rsquo;re posted. Filters narrow the list, an &ldquo;Entries with errors&rdquo; filter and red error icons call out what needs attention, and users can select entries and batch post them, with a toast message confirming the result.</figcaption>
+        </figure>
+        <figure class="comp-design">
+          <img src="images/je-design/power-posting.jpg" alt="Upload power posting dialog explaining the required format and supported file types, with save entries and post entries buttons" loading="lazy">
+          <figcaption><strong>Power posting.</strong> Accountants can import many journal entries from a spreadsheet. The dialog explains the required format, links to the template, lists supported file types and lets users save the entries for review or post them right away.</figcaption>
+        </figure>
+      </section>
+
+      <section class="comp-block">
+        <p class="research-meta">Flow 3 &middot; Posted entries</p>
+        <h2>Find, adjust and reverse posted entries</h2>
+        <figure class="comp-design">
+          <img src="images/je-design/posted-entries.jpg" alt="Posted entries table filtered by date and user, with columns for posting date, user posted and entry type" loading="lazy">
+          <figcaption><strong>Posted entries home.</strong> The page opens already filtered to today&rsquo;s date and the logged-in user, so accountants land on the entries they&rsquo;re most likely looking for. Filter chips make it easy to widen the search.</figcaption>
+        </figure>
+        <div class="row">
+          <div class="col-md-6">
+            <figure class="comp-design">
+              <img src="images/je-design/adjust-entry.jpg" alt="Adjust entry screen with the original entry filled in and a required reason for adjustment field" loading="lazy">
+              <figcaption><strong>Adjusting an entry.</strong> The original entry opens ready to edit, with a required reason for the adjustment to keep a clear audit trail.</figcaption>
+            </figure>
+          </div>
+          <div class="col-md-6">
+            <figure class="comp-design">
+              <img src="images/je-design/reverse-entry.jpg" alt="View entry screen with a reason for reversing field, a reversal date and a design note" loading="lazy">
+              <figcaption><strong>Reversing an entry.</strong> Users review the entry, add a reason and confirm the reversal date, which defaults to today and can be changed.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="comp-block">
+        <p class="research-meta">Flow 4 &middot; Recurring entries</p>
+        <h2>Set it up once, post it every month</h2>
+        <div class="row">
+          <div class="col-md-6">
+            <figure class="comp-design">
+              <img src="images/je-design/recurring-entries.jpg" alt="Recurring entries table with group, company, journal and status filters and a current month filter chip" loading="lazy">
+              <figcaption><strong>Recurring entries home.</strong> The list loads both current-month and post-ahead entries, but hides post-ahead entries by default so the current month stays front and center.</figcaption>
+            </figure>
+          </div>
+          <div class="col-md-6">
+            <figure class="comp-design">
+              <img src="images/je-design/edit-recurring.jpg" alt="Edit recurring entry screen using the same layout as create entry, with only cancel and post actions" loading="lazy">
+              <figcaption><strong>Editing and posting.</strong> Editing a one-off recurring entry reuses the familiar create entry layout with a clear &ldquo;Edit recurring entry&rdquo; title and just two actions, post and cancel. After posting, the entry is locked and a toast confirms it.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="comp-block">
+        <p class="research-meta">Design principles</p>
+        <h2>What tied the flows together</h2>
+        <ul class="comp-learned">
+          <li><strong>Consistency.</strong> Create, adjust, reverse and edit all share one layout, so users only have to learn it once.</li>
+          <li><strong>Always show the balance.</strong> Debit, credit and total stay visible, and an out-of-balance total turns red.</li>
+          <li><strong>Catch errors early.</strong> Inline validation and error filters replace finding out after posting.</li>
+          <li><strong>Clear feedback.</strong> Toast messages confirm posting, filling the gap research found when confirmation disappeared in under a second.</li>
+          <li><strong>Smart defaults.</strong> Default store, today&rsquo;s date and pre-filtered lists save clicks on everyday tasks.</li>
+        </ul>
+      </section>
+
+      <p class="research-back text-center">
+        <a href="mailto:Kenziecalvert1@gmail.com" class="btn btn-cv">Email me</a>
+        <a href="index.html#portfolio" class="btn btn-cv">Back to portfolio</a>
+      </p>
+
+    </div>
+  </main>
+  <!-- end section main content -->
+
+  <!-- start section footer -->
+  <div id="footer" class="text-center">
+    <div class="container">
+      <div class="socials-media text-center">
+
+        <ul class="list-unstyled">
+          <li><a href="https://www.linkedin.com/in/mckenzie-calvert/"><i class="ion-social-linkedin"></i></a></li>
+
+        </ul>
+
+      </div>
+
+
+    </div>
+  </div>
+  <!-- End section footer -->
+
+  <!-- JavaScript Libraries -->
+  <script src="lib/jquery/jquery.min.js"></script>
+  <script src="lib/jquery/jquery-migrate.min.js"></script>
+  <script src="lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="lib/typed/typed.js"></script>
+  <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+  <script src="lib/magnific-popup/magnific-popup.min.js"></script>
+  <script src="lib/isotope/isotope.pkgd.min.js"></script>
+
+
+
+  <!-- Template Main Javascript File -->
+  <script src="js/main.js"></script>
+
+</body>
+
+</html>
