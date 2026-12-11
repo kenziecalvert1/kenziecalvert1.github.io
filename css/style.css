@@ -809,3 +809,10 @@ nav ul li a {
     font-size: 22px;
   }
 }
+
+/* slide-deck case studies: separate white slides from the page */
+.case-study-slides .case-study-img {
+  margin-bottom: 24px;
+  border: 1px solid #e6dfe6;
+  border-radius: 6px;
+}
