@@ -874,3 +874,5 @@ nav ul li a {
 @media (max-width: 767px) { .wedding-menus { margin-bottom: 20px; } }
 .wedding-logo { width: 100%; max-width: 200px; height: auto; }
 @media (max-width: 767px) { .wedding-logo { max-width: 140px; margin-bottom: 24px; } }
+.comp-block p a { color: #1d3657; text-decoration: underline; text-underline-offset: 3px; }
+.comp-block p a:hover { color: #8a5a83; }
