@@ -816,3 +816,31 @@ nav ul li a {
   border: 1px solid #e6dfe6;
   border-radius: 6px;
 }
+
+/* College research page */
+.research-page { background: #fffeff; padding: 150px 0 90px; }
+.research-page .container { max-width: 1100px; }
+.research-intro { padding-bottom: 70px; margin-bottom: 70px; border-bottom: 1px solid #ece4ec; }
+.research-intro-photo { display: block; width: 100%; max-width: 380px; border-radius: 12px; }
+.research-kicker, .research-meta { font-size: 13px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: #8a6a8a; margin-bottom: 10px; }
+.research-title { font-size: 44px; font-weight: 700; color: #1d3657; margin-bottom: 20px; }
+.research-lead { font-size: 18px; line-height: 1.7; color: #444; }
+.research-project { margin-bottom: 90px; }
+.research-project h2 { font-size: 28px; font-weight: 700; color: #1d3657; margin-bottom: 14px; }
+.research-project p { font-size: 16px; line-height: 1.7; color: #444; }
+.research-role { color: #1d3657 !important; }
+.research-finding { background: #f6eef6; border-left: 4px solid #1d3657; padding: 14px 18px; border-radius: 0 8px 8px 0; margin: 20px 0 24px; }
+.research-project-img { display: block; width: 100%; border-radius: 10px; border: 1px solid #ece4ec; box-shadow: 0 10px 30px rgba(29, 54, 87, 0.10); transition: transform .2s ease; }
+.research-project a:hover .research-project-img { transform: translateY(-4px); }
+.research-project-paper { max-width: 440px; margin: 0 auto; }
+.research-back { margin-top: 20px; }
+@media (max-width: 767px) {
+  .research-page { padding: 110px 0 60px; }
+  .research-intro { padding-bottom: 45px; margin-bottom: 45px; }
+  .research-intro-photo { max-width: 260px; margin: 0 auto 30px; }
+  .research-title { font-size: 32px; }
+  .research-project { margin-bottom: 60px; }
+  .research-project-img { margin-bottom: 26px; }
+}
+.research-more { display: inline-block; margin-top: 8px; font-weight: 600; color: #1d3657; border-bottom: 2px solid #1d3657; padding-bottom: 2px; }
+.research-more:hover { color: #8a6a8a; border-color: #8a6a8a; text-decoration: none; }
